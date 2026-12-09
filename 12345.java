@@ -1,28 +1,4 @@
 
-class typingdemo{
-public static void main (string[] args){
-int a=10;
-float number=a;
-system.out.printIn(a);
-system.out.printIn(number);
-}
-}
-
-
-
-
-
-class typingdemo {
-public static void main (string[] args){    
-float number=10.5f
-int a=(int)number;
-system.out.printin.("before float value:"+number);
-system.out.printin("after change in int value:"+a );
-}
- }
-  
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
